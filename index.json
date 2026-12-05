@@ -1,0 +1,83 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "BG",
+  "name": "Bulgaria"
+ },
+ "at": "2026-12-05T08:24:48Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 64998,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 7327,
+   "bytes": 899823
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 7894,
+   "bytes": 899870
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 7743,
+   "bytes": 899757
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 9068,
+   "bytes": 899726
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 8912,
+   "bytes": 899839
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 8171,
+   "bytes": 899785
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 7333,
+   "bytes": 899803
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 7441,
+   "bytes": 899747
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 1109,
+   "bytes": 140737
+  }
+ ],
+ "bytes": 7339087,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 9835,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 7987,
+    "bytes": 899732
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 1848,
+    "bytes": 199896
+   }
+  ],
+  "bytes": 1099628,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-bg",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":44.01,"west":22.97,"north":44.02,"east":22.98},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/14113221865",44.01711,22.97376,"","amenity/parking"],["way/1553430911",44.0186,22.97614,"Нерегламентирано сметище","landuse/landfill"]]}

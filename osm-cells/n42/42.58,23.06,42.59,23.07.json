@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.58,"west":23.06,"north":42.59,"east":23.07},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12071097667",42.58516,23.06087,"Обръщателна","highway/bus_stop"],["way/176656977",42.58996,23.06486,"Шлакохранилище","landuse/landfill"]]}

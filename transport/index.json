@@ -1,0 +1,50 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "BG",
+  "name": "Bulgaria"
+ },
+ "at": "2026-12-23T12:00:24Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 12382,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 5731,
+   "bytes": 899784,
+   "south": 41.3483,
+   "north": 42.6906
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 5831,
+   "bytes": 899787,
+   "south": 42.6905,
+   "north": 43.5642
+  },
+  {
+   "file": "transport/stops/part-0003.json",
+   "count": 820,
+   "bytes": 107853,
+   "south": 43.5642,
+   "north": 46.3453
+  }
+ ],
+ "bytes": 1907424,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 720,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 720,
+    "bytes": 711970
+   }
+  ],
+  "bytes": 711970,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

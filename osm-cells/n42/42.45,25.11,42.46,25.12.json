@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.45,"west":25.11,"north":42.46,"east":25.12},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/243831156",42.45674,25.11272,"Стопански двор","landuse/farmyard"],["node/3086071862",42.45835,25.11396,"","amenity/drinking_water"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":43.01,"west":27.25,"north":43.02,"east":27.26},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1234676606",43.01055,27.25059,"","leisure/pitch"],["node/6043351998",43.01903,27.25637,"Партизани","public_transport/stop_position"]]}

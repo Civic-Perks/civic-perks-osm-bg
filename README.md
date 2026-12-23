@@ -4,8 +4,9 @@ The named places and the cities of **Bulgaria** (BG), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 64,998 places in 9 part(s) of this repository
-- 9,835 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 259,437 places in 25 part(s) of this repository
+- 9,834 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 12,382 transport stops and 720 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **27 cities**, **231 towns** and 9,577 smaller settlements, 9,835 rows in all:
+The cities and towns this repository names — **27 cities**, **230 towns** and 9,577 smaller settlements, 9,834 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -46,7 +47,7 @@ The cities and towns this repository names — **27 cities**, **231 towns** and 
 | Хасково | city | 41.9346 | 25.5557 |
 | Шумен | city | 43.2704 | 26.9247 |
 | Ямбол | city | 42.4839 | 26.5106 |
-| Corabia | town | 43.7750 | 24.5060 |
+| Corabia | town | 43.7748 | 24.4948 |
 | Айтос | town | 42.7019 | 27.2520 |
 | Аксаково | town | 43.2586 | 27.8174 |
 | Алфатар | town | 43.9440 | 27.2870 |
@@ -147,10 +148,10 @@ The cities and towns this repository names — **27 cities**, **231 towns** and 
 | Каспичан | town | 43.3141 | 27.1613 |
 | Кермен | town | 42.5056 | 26.2561 |
 | Килифарево | town | 42.9932 | 25.6211 |
-| Китанчево | town | 43.7322 | 26.8941 |
+| Китанчево | town | 43.7318 | 26.8953 |
 | Китен | town | 42.2358 | 27.7742 |
 | Клисура | town | 42.6937 | 24.4494 |
-| Кнежа | town | 43.4990 | 24.0745 |
+| Кнежа | town | 43.4966 | 24.0813 |
 | Козлодуй | town | 43.7751 | 23.7293 |
 | Копривщица | town | 42.6375 | 24.3578 |
 | Костандово | town | 42.0246 | 24.1094 |
@@ -162,7 +163,6 @@ The cities and towns this repository names — **27 cities**, **231 towns** and 
 | Криводол | town | 43.3675 | 23.4751 |
 | Кричим | town | 42.0423 | 24.4703 |
 | Крумовград | town | 41.4731 | 25.6546 |
-| Крушари | town | 43.8189 | 27.7564 |
 | Крън | town | 42.6678 | 25.3807 |
 | Кубрат | town | 43.7967 | 26.5007 |
 | Куклен | town | 42.0338 | 24.7878 |
@@ -183,7 +183,7 @@ The cities and towns this repository names — **27 cities**, **231 towns** and 
 | Мелник | town | 41.5229 | 23.3932 |
 | Меричлери | town | 42.1344 | 25.4980 |
 | Мизия | town | 43.6897 | 23.8536 |
-| Момин проход | town | 42.3328 | 23.8722 |
+| Момин проход | town | 42.3325 | 23.8716 |
 | Момчилград | town | 41.5263 | 25.4109 |
 | Мъглиж | town | 42.6058 | 25.5460 |
 | Неделино | town | 41.4563 | 25.0786 |
@@ -264,7 +264,7 @@ The cities and towns this repository names — **27 cities**, **231 towns** and 
 | Угърчин | town | 43.0960 | 24.4210 |
 | Хаджидимово | town | 41.5158 | 23.8518 |
 | Харманли | town | 41.9303 | 25.9015 |
-| Хисаря | town | 42.5133 | 24.6948 |
+| Хисаря | town | 42.5047 | 24.7100 |
 | Цар Калоян | town | 43.6066 | 26.2412 |
 | Царево | town | 42.1703 | 27.8483 |
 | Чепеларе | town | 41.7257 | 24.6853 |
